@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobayer Hossain — Portfolio</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --primary: #0f3d2e;
+      --accent: #1b6b50;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #e4e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      padding: 48px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-size: 1.05rem;
+      opacity: 0.95;
+      max-width: 760px;
+      margin: 0 auto 18px;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      font-size: 0.92rem;
+    }
+
+    .contact-bar a,
+    .contact-bar span {
+      color: #ffffff;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    main {
+      max-width: 920px;
+      margin: -24px auto 48px;
+      padding: 0 18px;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 16px;
+    }
+
+    .item {
+      margin-bottom: 14px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-title {
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .item-meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .tag {
+      background: #eef6f2;
+      color: var(--primary);
+      border: 1px solid #cce3d8;
+      padding: 5px 11px;
+      border-radius: 20px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding-bottom: 28px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JOBAYER HOSSAIN</h1>
+    <p class="subtitle">
+      B.A. Student — Sciences of Hadith &amp; Islamic Studies (5th Semester), International Islamic University Chittagong (IIUC) &bull; Hafiz-ul-Qur'an
+    </p>
+    <div class="contact-bar">
+      <span>Nateshwar, Sonaimuri, Noakhali, Bangladesh</span>
+      <a href="tel:+8801341800260">+880 1341-800260</a>
+      <a href="mailto:Jobayerhossain99206@gmail.com">Jobayerhossain99206@gmail.com</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="profile">
+      <h2>Profile</h2>
+      <p>
+        Motivated fifth-semester B.A. student in Sciences of Hadith and Islamic Studies at IIUC, built on a traditional foundation as a Hafiz-ul-Qur'an and a graduate of Dawra-e-Hadith. Brings over three years of hands-on teaching and khutbah experience, and is eager to deepen academic knowledge, engage in research and learn under faculty guidance.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-title">B.A. in Sciences of Hadith &amp; Islamic Studies</div>
+        <div class="item-meta">International Islamic University Chittagong (IIUC), Chattogram &bull; 5th Semester (Exp. 2028)</div>
+      </div>
+      <div class="item">
+        <div class="item-title">Dawra-e-Hadith (equiv. Master's in Islamic Studies)</div>
+        <div class="item-meta">Jamia Subhania, Turag, Dhaka &bull; 2023</div>
+      </div>
+      <div class="item">
+        <div class="item-title">Dakhil (equiv. SSC)</div>
+        <div class="item-meta">Gawsia Islamia Fazil Madrasa, Mohammadpur &bull; 2023</div>
+      </div>
+      <div class="item">
+        <div class="item-title">Hifz-ul-Qur'an</div>
+        <div class="item-meta">Jamia Islamia Baitul Falah, Mohammadpur &bull; 2013</div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <p class="item-meta" style="margin-bottom: 10px;">
+        3+ years of combined online and in-person teaching and khutbah experience:
+      </p>
+      <ul>
+        <li><strong>Freelance Online Tutor</strong> (Remote) — Current</li>
+        <li><strong>Online Teacher</strong>, Madrasatul Madinah Online — Current</li>
+        <li><strong>Islamic Studies Teacher</strong>, Arabic Model International School, Uttara</li>
+        <li><strong>Alimiyyah Teacher</strong>, Tarbiyah Online Madrasa</li>
+        <li><strong>Khatib</strong>, Arabic Model Madrasa Jame Mosque, Turag</li>
+      </ul>
+    </section>
+
+    <section id="certification">
+      <h2>Certification</h2>
+      <div class="item">
+        <div class="item-title">Teaching Ijaza (Qur'an &amp; foundational Islamic studies)</div>
+        <div class="item-meta">Madrasatul Madina Online &bull; Oct 2026</div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; Languages</h2>
+      <div class="grid-2">
+        <div>
+          <div class="item-title">Core Skills</div>
+          <div class="tags">
+            <span class="tag">Qur'an Recitation (Tajweed &amp; Tarteel)</span>
+            <span class="tag">Fiqh, Aqeedah, Seerah &amp; Tafsir</span>
+            <span class="tag">Arabic Grammar &amp; Language</span>
+            <span class="tag">Public Speaking &amp; Khutbah</span>
+          </div>
+        </div>
+        <div>
+          <div class="item-title">Languages</div>
+          <div class="tags">
+            <span class="tag">Arabic — Fluent</span>
+            <span class="tag">English — Fluent</span>
+            <span class="tag">Bangla — Native</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2>Academic &amp; Technical Interests</h2>
+      <div class="tags">
+        <span class="tag">Hadith Sciences</span>
+        <span class="tag">Fiqh</span>
+        <span class="tag">Aqeedah</span>
+        <span class="tag">Seerah</span>
+        <span class="tag">Tafsir</span>
+        <span class="tag">Arabic Language</span>
+        <span class="tag">Online Teaching (Zoom, Google Meet)</span>
+        <span class="tag">MS Word, PowerPoint, Google Docs</span>
+        <span class="tag">Time Management</span>
+      </div>
+    </section>
+
+    <section id="personal">
+      <h2>Personal Details</h2>
+      <ul>
+        <li><strong>Date of Birth:</strong> 03 May 1998</li>
+        <li><strong>Place of Birth:</strong> Noakhali, Bangladesh</li>
+        <li><strong>Nationality:</strong> Bangladeshi</li>
+        <li><strong>Father's Name:</strong> Md. Tazul Islam</li>
+        <li><strong>Mother's Name:</strong> Saleha Begum</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Jobayer Hossain. All rights reserved.
+  </footer>
+</body>
+</html>
+```[cite: 3]
+
+---
